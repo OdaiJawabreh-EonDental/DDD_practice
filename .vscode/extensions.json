@@ -1,0 +1,8 @@
+{
+	"recommendations": [
+		"dbaeumer.vscode-eslint",
+		"esbenp.prettier-vscode",
+		"devcycles.contextive",
+		"streetsidesoftware.code-spell-checker"
+	]
+}

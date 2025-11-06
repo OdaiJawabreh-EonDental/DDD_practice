@@ -1,0 +1,4 @@
+/*
+this file is used to set up global configuration for Jest tests.
+like connect db test and mange env variables etc
+*/

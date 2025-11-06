@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "exclude": [
+    "node_modules",
+    "test",
+    "dist",
+    "**/*spec.ts"
+  ],
+  "paths": {
+    "@/domain/*": "src/common/domain/*",
+    "@/sub-domains/*": "src/sub-domains/*",
+    "@/constants": "src/common/constants/",
+    "@/infra/*": "src/common/infra/*",
+    "@/repos": "src/common/repos/",
+    "@/types": "src/common/types/"
+  }
+}

@@ -1,0 +1,13 @@
+{
+	"editor.detectIndentation": false,
+	"editor.tabSize": 2,
+	"editor.insertSpaces": false,
+	"editor.codeActionsOnSave": {
+		"source.fixAll": "explicit",
+		"source.fixAll.eslint": "explicit"
+	},
+	"javascript.suggestionActions.enabled": false,
+	"cSpell.words": [
+		"nodenext"
+	]
+}
